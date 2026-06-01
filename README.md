@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi, I'm Kyle Liberty 👋
 
-<!--
-**KyleL301/KyleL301** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Aspiring Full Stack Software Developer
 
-Here are some ideas to get you started:
+I am currently completing the HyperionDev Software Engineering Bootcamp and transitioning into software development after building professional experience in education, coaching, and fitness.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Technical Skills
+
+### Languages
+- JavaScript
+- Python
+- HTML5
+- CSS3
+
+### Front-End
+- React
+- Responsive Web Design
+
+### Back-End
+- Node.js
+- Express.js
+
+### Databases
+- PostgreSQL
+
+### Tools
+- Git
+- GitHub
+- VS Code
+
+---
+
+## Current Goals
+
+- Complete HyperionDev Bootcamp
+- Build more full-stack applications
+- Expand knowledge in Generative AI
+- Secure a Graduate or Junior Software Developer role
+
+---
+
+## Connect With Me
+
+📧 Email: kylesamyl@gmail.com
+
+🌍 Location: Cape Town, South Africa
