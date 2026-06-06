@@ -1,33 +1,59 @@
 # Hi, I'm Kyle Liberty 👋
 
-## Graduate Software Developer
+## Graduate Software Developer | Full Stack Development & Software Engineering
 
-I am an aspiring Full Stack Software Developer with a background in education, coaching, and performance development. I recently completed Levels 1–3 of the HyperionDev Immersive Software Engineering & Full Stack Development Bootcamp and am actively building projects while pursuing opportunities in software development.
+I am a Graduate Software Developer with a background in education, coaching, and performance development. I recently completed Levels 1–3 of the HyperionDev Immersive Software Engineering & Full Stack Development Bootcamp, where I gained practical experience across front-end, back-end, database, and software engineering concepts.
+
+I am passionate about building software solutions, solving real-world problems, and continuously improving my technical skills. I am actively seeking opportunities as a Graduate Software Developer, Junior Software Developer, Junior Full Stack Developer, or Software Engineering Intern.
 
 ---
 
 ## 🚀 Technical Skills
 
-### Languages
+### Programming Languages
 - JavaScript
-- Python
 - Java
 - SQL
 
-### Front-End
+### Front-End Development
 - HTML5
 - CSS3
+- Bootstrap
+- React
 - Responsive Web Design
+- Accessibility
 - DOM Manipulation
+- Event Handling
 
-### Back-End
+### Back-End Development
 - Node.js
 - Express.js
 - MongoDB
+- JWT Authentication
+- REST API Development
+- Back-End Integration
 
-### Tools
+### Software Engineering
+- Object-Oriented Programming (OOP)
+- Data Structures
+- Algorithms
+- Refactoring
+- System Architecture
+- Network Protocols
+- HTTP Requests & Responses
+- JSON & Web Storage APIs
+- Software Documentation
+- Defensive Programming
+
+### Databases
+- Relational Databases
+- SQL
+- MongoDB
+
+### Development Tools
 - Git
 - GitHub
+- Docker
 - Visual Studio Code
 - Eclipse
 
@@ -35,8 +61,16 @@ I am an aspiring Full Stack Software Developer with a background in education, c
 
 ## 📂 Featured Projects
 
-### Garden Advice App
-Interactive gardening advice web application built using HTML, CSS and JavaScript.
+### 🌱 Garden Advice App
+
+An interactive gardening advice web application developed using HTML, CSS, and JavaScript.
+
+**Key Features**
+- Dynamic user interaction
+- DOM manipulation
+- Event-driven functionality
+- Responsive user interface
+- GitHub Pages deployment
 
 🔗 Repository:
 https://github.com/KyleL301/garden-advice-app
@@ -46,35 +80,77 @@ https://kylel301.github.io/garden-advice-app/
 
 ---
 
-## 📚 Currently Learning
+## 📚 HyperionDev Bootcamp Topics Completed
 
-- React
-- Generative AI
-- Advanced Software Development Concepts
-- Agile Development Practices
-- REST APIs
+### Level 1
+- HTML & CSS
+- Responsive Design
+- Bootstrap
+- JavaScript Fundamentals
+- Functions & Scope
+- Higher-Order Functions
+- Closures
+- Object-Oriented Programming
+- DOM Manipulation
+- Event Handling
+- HTTP Requests & Responses
+- JSON APIs
+- Git & GitHub
+- Deployment
+
+### Level 2
+- Databases
+- SQL
+- Node.js
+- React Fundamentals
+- React Hooks
+- React Routing
+- React Form Validation
+- React Testing
+- Git Workflows
+- React Deployment
+
+### Level 3
+- Back-End Web Development
+- Express.js
+- MongoDB
+- Authentication with JWT
+- Java Fundamentals
+- Advanced Object-Oriented Programming
+- Data Structures & Algorithms
+- Refactoring
+- Docker
+- Software Documentation
 
 ---
 
-## 🎯 Career Interests
+## 🎯 Currently Learning
 
-I am actively seeking opportunities as:
+- Advanced Software Engineering Concepts
+- Full Stack Application Development
+- Agile Development Practices
+- Generative AI Applications
+- Cloud & DevOps Concepts
 
-- Graduate Software Developer
-- Junior Software Developer
-- Junior Full Stack Developer
-- Software Engineering Intern
-- QA Engineer Intern
+---
+
+## 📈 Current Goals
+
+- Build and deploy additional portfolio projects
+- Strengthen React and Full Stack Development skills
+- Learn C# and ASP.NET Core
+- Gain practical experience with Azure DevOps
+- Secure a Graduate or Junior Software Development role
 
 ---
 
 ## 📫 Connect With Me
 
-LinkedIn:
+### LinkedIn
 https://www.linkedin.com/in/kyle-liberty-7747b0142
 
-GitHub:
+### GitHub
 https://github.com/KyleL301
 
-Email:
+### Email
 kylesamyl@gmail.com
