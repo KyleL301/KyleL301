@@ -78,6 +78,23 @@ https://github.com/KyleL301/garden-advice-app
 🔗 Live Demo:
 https://kylel301.github.io/garden-advice-app/
 
+### 👨‍🍳 Chef's Favourite Meals
+
+A restaurant ordering application that uses TheMealDB API to generate meal recommendations based on ingredients entered by the user.
+
+**Key Features**
+- API Integration
+- Async/Await
+- Session Storage
+- Dynamic Order Management
+- Responsive Design
+
+🔗 Repository:
+https://github.com/KyleL301/chefs-favourite-meals
+
+🔗 Live Demo:
+https://kylel301.github.io/chefs-favourite-meals/
+
 ---
 
 ## 📚 HyperionDev Bootcamp Topics Completed
