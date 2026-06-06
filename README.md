@@ -1,48 +1,80 @@
 # Hi, I'm Kyle Liberty 👋
 
-## Aspiring Full Stack Software Developer
+## Graduate Software Developer
 
-I am currently completing the HyperionDev Software Engineering Bootcamp and transitioning into software development after building professional experience in education, coaching, and fitness.
+I am an aspiring Full Stack Software Developer with a background in education, coaching, and performance development. I recently completed Levels 1–3 of the HyperionDev Immersive Software Engineering & Full Stack Development Bootcamp and am actively building projects while pursuing opportunities in software development.
 
 ---
 
-## Technical Skills
+## 🚀 Technical Skills
 
 ### Languages
 - JavaScript
 - Python
-- HTML5
-- CSS3
+- Java
+- SQL
 
 ### Front-End
-- React
+- HTML5
+- CSS3
 - Responsive Web Design
+- DOM Manipulation
 
 ### Back-End
 - Node.js
 - Express.js
-
-### Databases
-- PostgreSQL
+- MongoDB
 
 ### Tools
 - Git
 - GitHub
-- VS Code
+- Visual Studio Code
+- Eclipse
 
 ---
 
-## Current Goals
+## 📂 Featured Projects
 
-- Complete HyperionDev Bootcamp
-- Build more full-stack applications
-- Expand knowledge in Generative AI
-- Secure a Graduate or Junior Software Developer role
+### Garden Advice App
+Interactive gardening advice web application built using HTML, CSS and JavaScript.
+
+🔗 Repository:
+https://github.com/KyleL301/garden-advice-app
+
+🔗 Live Demo:
+https://kylel301.github.io/garden-advice-app/
 
 ---
 
-## Connect With Me
+## 📚 Currently Learning
 
-📧 Email: kylesamyl@gmail.com
+- React
+- Generative AI
+- Advanced Software Development Concepts
+- Agile Development Practices
+- REST APIs
 
-🌍 Location: Cape Town, South Africa
+---
+
+## 🎯 Career Interests
+
+I am actively seeking opportunities as:
+
+- Graduate Software Developer
+- Junior Software Developer
+- Junior Full Stack Developer
+- Software Engineering Intern
+- QA Engineer Intern
+
+---
+
+## 📫 Connect With Me
+
+LinkedIn:
+https://www.linkedin.com/in/kyle-liberty-7747b0142
+
+GitHub:
+https://github.com/KyleL301
+
+Email:
+kylesamyl@gmail.com
